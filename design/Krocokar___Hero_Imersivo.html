@@ -1,0 +1,615 @@
+<!DOCTYPE html><html lang="pt-BR" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Krocokar — Hero Imersivo | Customização Automotiva</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="87dc26b543ccf415===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FDC513',
+        'on-primary': '#000000',
+        'primary-hover': '#D99F00',
+        'on-primary-hover': '#000000',
+        'accent': '#FDC513',
+        'surface': '#000000',
+        'on-surface': '#FFFFFF',
+        'surface-card': '#1A1A1A',
+        'on-surface-card': '#FFFFFF',
+        'surface-elevated': '#2B2B2B',
+        'on-surface-elevated': '#FFFFFF',
+        'surface-light': '#F5F5F5',
+        'on-surface-light': '#1A1A1A',
+        'on-surface-muted': '#BDBDBD',
+        'outline': '#2B2B2B',
+        'outline-subtle': '#3D3D3D',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.75px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '1px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '250ms',
+        'surface-enter': '450ms',
+        'media-zoom': '500ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'surface-enter': '0ms',
+        'media-zoom': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'media-zoom': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .carbon-surface {
+      background-image:
+        linear-gradient(45deg, rgba(255, 255, 255, 0.025) 25%, transparent 25%),
+        linear-gradient(-45deg, rgba(255, 255, 255, 0.025) 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, rgba(255, 255, 255, 0.025) 75%),
+        linear-gradient(-45deg, transparent 75%, rgba(255, 255, 255, 0.025) 75%);
+      background-size: 16px 16px;
+      background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+    }
+    .hero-enter {
+      opacity: 0;
+      transform: translateY(16px);
+      animation: heroFadeUp 550ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    .hero-enter-delay-1 { animation-delay: 80ms; }
+    .hero-enter-delay-2 { animation-delay: 160ms; }
+    .hero-enter-delay-3 { animation-delay: 240ms; }
+    @keyframes heroFadeUp {
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .hero-enter { opacity: 1 !important; transform: none !important; }
+    }
+    html.reduced-motion *, html.reduced-motion *::before, html.reduced-motion *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+    html.reduced-motion .hero-enter { opacity: 1 !important; transform: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Cabeçalho escuro sticky -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-page-margin h-20 flex items-center justify-between gap-4">
+        <a href="#inicio" class="flex items-center shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm" aria-label="Krocokar — Página inicial">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrB--J7t8wycdeqk6dF10yfBKucvU3No3CHJ0NhW2c2MNgzREkp3Q7g5tFV9COHDqgIRtNT7LYTrhNTKbDYU3Q5ZtlyVO-JFme6OYHMpZHlKtAzJ9AA3rFtzYqABaQPlasHSywbKbB8oWy1KrGXN55HfEmguEnd4yWFL1_s7Y9d7F3i68Sg6p-64QNaPMZu0MgYsaEBwnPQKJnFwquJYtxZHTpc77QIKrD8Z-vx3CLQpBHicJY25Wlo9jFhs" alt="Logotipo oficial Krocokar" class="h-10 sm:h-11 w-auto object-contain" data-stitch-original-src="506446eecad1c28c===../../uploads/logo-6e34ea.png">
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-6" aria-label="Navegação principal">
+          <a href="#inicio" class="group relative py-2 font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Início</span>
+            <span class="absolute left-0 bottom-0 w-full h-0.5 bg-primary scale-x-0 group-hover:scale-x-100 transition-transform duration-state-change origin-left"></span>
+          </a>
+          <a href="#sobre" class="group relative py-2 font-label text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Desde 1979</span>
+            <span class="absolute left-0 bottom-0 w-full h-0.5 bg-primary scale-x-0 group-hover:scale-x-100 transition-transform duration-state-change origin-left"></span>
+          </a>
+          <a href="#servicos" class="group relative py-2 font-label text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Serviços</span>
+            <span class="absolute left-0 bottom-0 w-full h-0.5 bg-primary scale-x-0 group-hover:scale-x-100 transition-transform duration-state-change origin-left"></span>
+          </a>
+          <a href="#projetos" class="group relative py-2 font-label text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Projetos</span>
+            <span class="absolute left-0 bottom-0 w-full h-0.5 bg-primary scale-x-0 group-hover:scale-x-100 transition-transform duration-state-change origin-left"></span>
+          </a>
+          <a href="#unidades" class="group relative py-2 font-label text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Unidades</span>
+            <span class="absolute left-0 bottom-0 w-full h-0.5 bg-primary scale-x-0 group-hover:scale-x-100 transition-transform duration-state-change origin-left"></span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <button id="motion-toggle" type="button" aria-pressed="false" title="Alternar redução de animações" class="hidden sm:inline-flex items-center justify-center w-11 h-11 rounded bg-surface-card border border-outline text-on-surface-muted hover:border-primary hover:text-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">motion_photos_off</span>
+          </button>
+
+          <a href="#orcamento" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 min-h-11 bg-primary text-on-primary font-label px-3.5 sm:px-6 py-2.5 sm:py-3 rounded transition-colors duration-state-change ease-state-change hover:bg-primary-hover hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface shrink-0">
+            <span data-design-text-token="label-lg" class="text-label-lg uppercase sm:hidden">Orçamento</span>
+            <span data-design-text-token="label-lg" class="text-label-lg uppercase hidden sm:inline">Solicitar orçamento</span>
+          </a>
+
+          <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="mobile-nav" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded bg-surface-card border border-outline text-on-surface transition-colors duration-state-change hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav" hidden class="lg:hidden bg-surface-card border-t border-outline px-gutter-md py-4" aria-label="Navegação móvel">
+        <div class="flex flex-col gap-2">
+          <a href="#inicio" class="mobile-nav-link py-2.5 px-3 rounded font-label text-label-lg text-on-surface hover:bg-surface-elevated hover:text-primary transition-colors"><span data-design-text-token="label-lg">Início</span></a>
+          <a href="#sobre" class="mobile-nav-link py-2.5 px-3 rounded font-label text-label-lg text-on-surface-muted hover:bg-surface-elevated hover:text-primary transition-colors"><span data-design-text-token="label-lg">Desde 1979</span></a>
+          <a href="#servicos" class="mobile-nav-link py-2.5 px-3 rounded font-label text-label-lg text-on-surface-muted hover:bg-surface-elevated hover:text-primary transition-colors"><span data-design-text-token="label-lg">Serviços</span></a>
+          <a href="#projetos" class="mobile-nav-link py-2.5 px-3 rounded font-label text-label-lg text-on-surface-muted hover:bg-surface-elevated hover:text-primary transition-colors"><span data-design-text-token="label-lg">Projetos</span></a>
+          <a href="#unidades" class="mobile-nav-link py-2.5 px-3 rounded font-label text-label-lg text-on-surface-muted hover:bg-surface-elevated hover:text-primary transition-colors"><span data-design-text-token="label-lg">Unidades</span></a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- HERO IMERSIVO FULL-BLEED -->
+      <section id="inicio" class="relative bg-surface overflow-hidden border-b border-outline min-h-[620px] lg:min-h-[700px] flex items-center">
+        <img id="hero-bg-img" src="https://lh3.googleusercontent.com/aida/ALJJyrCMDYvyGRo3cyuiD3JIUZvK2h7o-Ke0qw4Xdoh1sr41HPDx6N8JJzO4MN1JT2U_50fWuQJoH-0SnY2h2_gZpequL_q8YzD0qpOCRbJt8CfmaJqDazMqXeWpxuHyy_FjFY-_y9o0k4NDALy5NQ5Nm_uVkwhnW2w5h1ry1oe9tZIh8MoM_rD_5Ynqoagzo2rN9jhVw3SYVPZS_0Jwf_ttkgMWsiVr-kRgySLI74FhfIsSBa-qhvOIkm0vTdc" alt="Veículo esportivo personalizado em estúdio escuro com detalhes em amarelo dourado" class="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-media-zoom" data-stitch-original-src="2471a2edd323b20e===../../images/hero_custom_car.jpg">
+        <!-- Gradiente escuro lateral e inferior para leitura de alto contraste -->
+        <div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/85 to-surface/35" aria-hidden="true"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-surface/40" aria-hidden="true"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto w-full px-gutter-md sm:px-page-margin py-16 lg:py-24">
+          <div class="max-w-2xl flex flex-col gap-6">
+            <div class="hero-enter">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-sm bg-surface-card border border-primary text-primary font-label uppercase">
+                <span class="w-1.5 h-1.5 rounded-full bg-primary" aria-hidden="true"></span>
+                <span data-design-text-token="label-sm" class="text-label-sm">São Paulo · Desde 1979</span>
+              </span>
+            </div>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="hero-enter hero-enter-delay-1 font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+              Seu carro. Seu estilo. <span class="text-primary">Nosso projeto.</span>
+            </h1>
+
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="hero-enter hero-enter-delay-2 font-body text-body-md md:text-body-lg text-on-surface-muted max-w-prose text-pretty">
+              Customização automotiva, envelopamento, proteção PPF, som e vídeo em São Paulo desde 1979. Precisão de oficina especializada em cada detalhe.
+            </p>
+
+            <div class="hero-enter hero-enter-delay-3 flex flex-wrap items-center gap-4 pt-2">
+              <a href="#orcamento" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 min-h-11 bg-primary text-on-primary font-label px-6 py-3.5 rounded transition-colors duration-state-change hover:bg-primary-hover hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span data-design-text-token="label-lg" class="text-label-lg uppercase">Solicitar orçamento</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+
+              <a href="#servicos" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 min-h-11 bg-transparent text-on-surface border border-outline-subtle font-label px-6 py-3.5 rounded transition-colors duration-state-change hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span data-design-text-token="label-lg" class="text-label-lg uppercase">Ver serviços</span>
+              </a>
+            </div>
+
+            <!-- Faixa de métricas rápidas no rodapé do Hero -->
+            <div class="grid grid-cols-3 gap-4 pt-8 mt-4 border-t border-outline max-w-lg">
+              <div>
+                <span class="font-display text-headline-md text-primary tabular-nums" data-counter="1979">1979</span>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Fundação</p>
+              </div>
+              <div>
+                <span class="font-display text-headline-md text-primary tabular-nums" data-counter="45" data-prefix="+">+45</span>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Anos em SP</p>
+              </div>
+              <div>
+                <span class="font-display text-headline-md text-primary tabular-nums" data-counter="2">2</span>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Unidades</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SEÇÃO INSTITUCIONAL LOGO ABAIXO DO HERO -->
+      <section id="sobre" class="py-section bg-surface-card border-b border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-page-margin">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+            <div class="lg:col-span-6 flex flex-col gap-4">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-primary uppercase">Autoridade Automotiva</span>
+              <h2 data-component-id="typography-headline" data-component-type="typography" data-component-variant="headline" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">
+                Há mais de quatro décadas transformando carros e realizando projetos únicos.
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+                Da aplicação de películas alemãs e PPF autorregenerativo até projetos acústicos sob medida, cada veículo passa por inspeção técnica rigorosa nas unidades Itaim e Santana.
+              </p>
+            </div>
+            <div class="lg:col-span-6">
+              <div class="rounded-md overflow-hidden border border-outline bg-surface">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB-4uaP3JE6Sw5FL5Y7GXNMMI99huokvs70SMUDrOCk11VzBSku6Oc2DHgPBJvmVbQDO6vMro7UIMBzApKtbI2BGLRqejHY5PkZ5M0-qSbaCaiD9pxn6f5D72yTUhZHWTEkYOJc9zAQLwsGXuaxL5EKi6JTIycy6gHi0g_5Tqtq0_5lNc5WKLrxqoMNk5ow1YRvb9741X-QhbLi5JU-hR3wXYFkn-tBkYn5ab-8Yh37NqeTIfJP0hGAHw" alt="Oficina e showroom Krocokar com veículos personalizados" class="w-full aspect-[16/9] object-cover block" data-stitch-original-src="b9994e244bfea718===../../images/about_workshop.jpg">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVIÇOS EM CARDS HORIZONTAIS (2 COLUNAS AMPLAS) -->
+      <section id="servicos" class="py-section lg:py-section-lg bg-surface">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-page-margin">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+            <div class="flex flex-col gap-3 max-w-2xl">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-primary uppercase">Especialidades</span>
+              <h2 data-component-id="typography-headline" data-component-type="typography" data-component-variant="headline" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">
+                Serviços em destaque
+              </h2>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted max-w-md">
+              Acabamento limpo, materiais originais e garantia técnica em cada projeto.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
+            <!-- Card Horizontal 1 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-surface-card border border-outline rounded-md overflow-hidden grid grid-cols-1 sm:grid-cols-12 transition-colors duration-card-hover hover:border-primary">
+              <div class="sm:col-span-5 overflow-hidden bg-surface">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDhF2mH5UGWiNnHPtQxcWahp29FIKKGX52pS3wzdtJlGdgrI1VLOp9BEIff4c0YY0v6RCuQlrQoSF8kCZ-NT71TIeiQoyDmLOQNT1KgNBxuuOUDxzrOecqZQGR9sBQQ9em2gv85g7E8ck6XduKMYYd5I9unsdSJBu31Ru6D6SeMychj3Xfl0Sa5QCzwmlUh_CoYsTj-IO1XNpHFwh1Wpti8uyAQbYKpqefEwXCZY9RAHm0g9av88fZqhiScR8WEiuw" alt="Envelopamento total e parcial" class="w-full h-full min-h-48 object-cover transition-transform duration-media-zoom group-hover:scale-105" data-stitch-original-src="34bfe6769836378f===../../images/service_envelopamento.jpg">
+              </div>
+              <div class="sm:col-span-7 p-6 flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-2">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary uppercase">Envelopamento</span>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Envelopamento total e parcial</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Mudança de cor, acabamento fosco, acetinado ou teto black piano com películas alemãs.</p>
+                </div>
+                <a href="#orcamento" class="inline-flex items-center gap-2 font-label text-label-lg text-primary hover:text-primary-hover">
+                  <span data-design-text-token="label-lg">Solicitar orçamento</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- Card Horizontal 2 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-surface-card border border-outline rounded-md overflow-hidden grid grid-cols-1 sm:grid-cols-12 transition-colors duration-card-hover hover:border-primary">
+              <div class="sm:col-span-5 overflow-hidden bg-surface">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD5DS7MsxjeCnp28dFWm4Nkw3i3pZ5hVbngTq3aQfC2Y8b6UcuDnH_eGbuVVc9ANG7Q21Rjg70H7tLCjhgxNHvD0PPYEiL77ZDc2BSC6qPvQiV4baVEOv7Z8qjOG10T09piwV3h4RW6vd3iAE0j-ZqlMIO25WaBDcymS7WIQ5jvcuyBH_7pfmxqFCDkDW1v_KjplvJ3fPElXvoYeyGE2EXCePuFIkQQKj3b92eIJJOZ99hJ5nx3" alt="PPF e proteção de pintura" class="w-full h-full min-h-48 object-cover transition-transform duration-media-zoom group-hover:scale-105" data-stitch-original-src="84be2af32ac1d450===../../images/service_ppf.jpg">
+              </div>
+              <div class="sm:col-span-7 p-6 flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-2">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary uppercase">PPF</span>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">PPF e proteção de pintura</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Película termoplástica brilhante ou fosca, hidrofóbica e autorregenerativa contra impactos.</p>
+                </div>
+                <a href="#orcamento" class="inline-flex items-center gap-2 font-label text-label-lg text-primary hover:text-primary-hover">
+                  <span data-design-text-token="label-lg">Solicitar orçamento</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- Card Horizontal 3 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-surface-card border border-outline rounded-md overflow-hidden grid grid-cols-1 sm:grid-cols-12 transition-colors duration-card-hover hover:border-primary">
+              <div class="sm:col-span-5 overflow-hidden bg-surface">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA7QP99QXabqF3m8gjwjGs1QGpu_zafoDwyskgUw0nYqWNd24O3bOaq3xvwG-bklHLbIIy9XlEDvOd7PHndqcfAv6gtHT_lCO9yA8EDDxTYz1yOPP5iKtYY8Atqw86yuAIbhzQzmNY00FMLBkW1kQAKyXOPzR4xYcD2P3qCdtMRekD3Z2oo-HCFzpOD1ije9wZ3V-iZ5wTp_qnbuInvDdit4unPQTT-QWqvpR79vthb8WyWM0e4sysidol6" alt="Películas automotivas e antivandalismo" class="w-full h-full min-h-48 object-cover transition-transform duration-media-zoom group-hover:scale-105" data-stitch-original-src="76ea1305145286de===../../images/service_pelicula.jpg">
+              </div>
+              <div class="sm:col-span-7 p-6 flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-2">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary uppercase">Película 3M</span>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Películas e antivandalismo</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Insulfilm 3M com rejeição térmica, proteção UV e segurança reforçada nos vidros.</p>
+                </div>
+                <a href="#orcamento" class="inline-flex items-center gap-2 font-label text-label-lg text-primary hover:text-primary-hover">
+                  <span data-design-text-token="label-lg">Solicitar orçamento</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- Card Horizontal 4 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-surface-card border border-outline rounded-md overflow-hidden grid grid-cols-1 sm:grid-cols-12 transition-colors duration-card-hover hover:border-primary">
+              <div class="sm:col-span-5 overflow-hidden bg-surface">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBoQ6_YiqTmscsKA47CpyGZuqYGIaKSTu0ljJ_FM6rxYv1H5VzYmlBHo-8SY2vho9tolCMvr6s38dkovj8YWH19O5JqGqBH8YZfZRURZW35QuX98-jD0P2A3Xz-ZyEzy_IYE1CFyNkviQ9C9a7YWkVItYMNs_zAKI6_M3JjfdOXaCxQtzjAWfnc-FrikUcym4WpD5dgUe3dxFEj3s9G3tKO37Xdi-7u8ykKMb87LimybOw1VvYjvWeeRovhJQ" alt="Projeto de som e vídeo" class="w-full h-full min-h-48 object-cover transition-transform duration-media-zoom group-hover:scale-105" data-stitch-original-src="6bf33a667a026ccb===../../images/service_som_video.jpg">
+              </div>
+              <div class="sm:col-span-7 p-6 flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-2">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary uppercase">Som &amp; Vídeo</span>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Projeto de som e vídeo</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Sistemas acústicos sob medida, tratamento de portas e fidelidade sonora de estúdio.</p>
+                </div>
+                <a href="#orcamento" class="inline-flex items-center gap-2 font-label text-label-lg text-primary hover:text-primary-hover">
+                  <span data-design-text-token="label-lg">Solicitar orçamento</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- Card Horizontal 5 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-surface-card border border-outline rounded-md overflow-hidden grid grid-cols-1 sm:grid-cols-12 transition-colors duration-card-hover hover:border-primary">
+              <div class="sm:col-span-5 overflow-hidden bg-surface">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD_QQmZ4jniNWprQxDNxjD9dgbt3q25QDbigzWwkubchNhKeSJS9tTTce4qq78991DaFR3-J2XRQ2h4yQgB9VTlTj5pFwzkzQ66rxIPP3cKcNnXlivZqKQvxoLlyMH9ZMBOEeiRqIydLs9Gx2KvNf4WZcsMwBJs_ze6TfzFBPwFwcbcrHFOEETu12io6v8JeSjcniLn0ajMK_B0cOq8GCAV1Zs-NautDpvAUeEXJ8ssjb65LSR6VnKEZNOSRtY" alt="Multimídia, CarPlay e câmera de ré" class="w-full h-full min-h-48 object-cover transition-transform duration-media-zoom group-hover:scale-105" data-stitch-original-src="af263cfb38d4da56===../../images/service_multimidia.jpg">
+              </div>
+              <div class="sm:col-span-7 p-6 flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-2">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary uppercase">Multimídia</span>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface text-balance">Multimídia, CarPlay e câmera de ré</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Integração original sem corte de chicote, Apple CarPlay, Android Auto e sensores HD.</p>
+                </div>
+                <a href="#orcamento" class="inline-flex items-center gap-2 font-label text-label-lg text-primary hover:text-primary-hover">
+                  <span data-design-text-token="label-lg">Solicitar orçamento</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- Card Horizontal 6 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-surface-card border border-outline rounded-md overflow-hidden grid grid-cols-1 sm:grid-cols-12 transition-colors duration-card-hover hover:border-primary">
+              <div class="sm:col-span-5 overflow-hidden bg-surface">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDFZgpMMriGlz0LOfGk4arwZOAOdbIijHl9VLzer9JJ1xOclVCPVKaMaFuSdXJvBuh1-Rl3T7dLpQ4PH2rEVm2g1uUfWfvcObM_R58LhmoH3NOB8V-ULNDHeiU7VKAaKwqJyR2vUM29qDupyQapasRWlXykS_nAwXmHII3QamaSWBXVq5llEYKmVQMwlEkTfcWRcjZfjSG_mfDJmYQTXbxZ3wAdsL45N8AzRlvQmRwLiAWoRGsJFIZp1QPLSc96" alt="Pintura de rodas e pinças" class="w-full h-full min-h-48 object-cover transition-transform duration-media-zoom group-hover:scale-105" data-stitch-original-src="a94e5251d68bbbd7===../../images/service_rodas_pincas.jpg">
+              </div>
+              <div class="sm:col-span-7 p-6 flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-2">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary uppercase">Rodas &amp; Pinças</span>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Pintura de rodas e pinças</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Acabamento em alta temperatura para pinças de freio, Kit Black e acessórios esportivos.</p>
+                </div>
+                <a href="#orcamento" class="inline-flex items-center gap-2 font-label text-label-lg text-primary hover:text-primary-hover">
+                  <span data-design-text-token="label-lg">Solicitar orçamento</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- GALERIA DE PROJETOS -->
+      <section id="projetos" class="py-section lg:py-section-lg bg-surface-card border-y border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-page-margin">
+          <div class="flex flex-col gap-3 mb-10">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-primary uppercase">Portfólio</span>
+            <h2 data-component-id="typography-headline" data-component-type="typography" data-component-variant="headline" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+              Projetos entregues
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <button type="button" data-gallery-item data-title="BMW X6 — Envelopamento Preto Fosco e Kit Black" data-category="Envelopamento + Kit Black" data-desc="Mudança completa de cor com material alemão preto fosco e pintura de pinças." data-img="../../images/gallery_bmw_x6.jpg" class="group relative rounded-md overflow-hidden border border-outline bg-surface text-left aspect-[4/3] hover:border-primary transition-colors">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDYyFsqW-PkSQD07gC-JB-qD8HWBk5ub5-d-5aHkzkB9vb2VrDVZl3grqhUJBfimdDGn67dp1sgdmih796UoYue5Z9K9wP5zaC-HyRx5kMFxALKnus7ouFxytbYxYHlb5iwl4_OihYfN1TW6P-wyRqn3B1SzYqyr7bAvhMHBtBs4bIdB6cJ23WJXRZn2eKJp2gE9DB0bpZwmpla-vw2c0BrLgt8p1lk0L34pexGzs8veowuyODBNLzrJw" alt="BMW X6 com envelopamento preto fosco" class="w-full h-full object-cover transition-transform duration-media-zoom group-hover:scale-105" data-stitch-original-src="62ca4ecc8b063d0b===../../images/gallery_bmw_x6.jpg">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/35 to-transparent"></div>
+              <div class="absolute bottom-0 inset-x-0 p-5">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary uppercase">Envelopamento</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface mt-1">BMW X6 — Preto Fosco</h3>
+              </div>
+            </button>
+
+            <button type="button" data-gallery-item data-title="Cupê Esportivo — Proteção PPF Full Body" data-category="PPF Brilhante" data-desc="Aplicação integral de Paint Protection Film transparente de alta resistência." data-img="../../images/gallery_porsche_ppf.jpg" class="group relative rounded-md overflow-hidden border border-outline bg-surface text-left aspect-[4/3] hover:border-primary transition-colors">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBIKaUXqMihYD_1Aegm6myWZyPPfQsJ-0enuBGb9__5fVRaDh5FIuzx1sAoHHk-P69dI1ChT_nsHW0tt-FN4M9be7OxgdB9DxTPHa6XYlN7uKGj8YR-z5vLnh7RyDxOZXn4BtsG4-rLxzYI7wr86DSVvWd6AAL5r3x80ItKexu9JVIPFVRHroglmqpWZqHwJoEz_XfEBwv-H9zjw3U5eb8y3w0OOZ4l2jKbwBkT4t90DXKvnFnxR2JnKZphjnc" alt="Cupê esportivo com PPF brilhante" class="w-full h-full object-cover transition-transform duration-media-zoom group-hover:scale-105" data-stitch-original-src="fc4ddd4586cc9ef6===../../images/gallery_porsche_ppf.jpg">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/35 to-transparent"></div>
+              <div class="absolute bottom-0 inset-x-0 p-5">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary uppercase">PPF Brilhante</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface mt-1">Proteção Integral</h3>
+              </div>
+            </button>
+
+            <button type="button" data-gallery-item data-title="Cabine Premium — Som Acústico e Multimídia" data-category="Som &amp; Multimídia" data-desc="Central multimídia com CarPlay sem fio e tratamento acústico de portas." data-img="../../images/gallery_interior_sound.jpg" class="group relative rounded-md overflow-hidden border border-outline bg-surface text-left aspect-[4/3] hover:border-primary transition-colors">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD-5lo064kg6R6hkJSYDpwd8ZcmAtPddeGfA8b9sk2ct7B3Vf3YH7gQR1g0Oogwj4RXpyqwAXew4ItLQ0rrA5fgBbv3XXajtz4AVVhf7_iDzIAk_1qcAciBBBlUmv7dYGqRlFYeIUO5UavL74k8FuuG71Y34Eo1Qd-WvNDhmZZTDkLYnt2hWMb0yBs6gRIAQ51CWkLPbOHldsnzGCUKPfugEiHFFVisgsmpw6no-VrkA9yW_-SvyTg_WBlsAIIszWk" alt="Interior com som acústico e multimídia" class="w-full h-full object-cover transition-transform duration-media-zoom group-hover:scale-105" data-stitch-original-src="40a0a5a3ff7b4c74===../../images/gallery_interior_sound.jpg">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/35 to-transparent"></div>
+              <div class="absolute bottom-0 inset-x-0 p-5">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary uppercase">Som &amp; Multimídia</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface mt-1">Projeto Acústico</h3>
+              </div>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ORÇAMENTO + UNIDADES -->
+      <section id="orcamento" class="py-section lg:py-section-lg bg-surface carbon-surface">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-page-margin">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+            <div class="lg:col-span-6">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-primary uppercase">Orçamento</span>
+              <h2 data-component-id="typography-headline" data-component-type="typography" data-component-variant="headline" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface mt-2 mb-6 text-balance">
+                Vamos criar um projeto único para o seu carro?
+              </h2>
+              <form id="quote-form" class="bg-surface-card border border-outline rounded-md p-6 flex flex-col gap-4">
+                <label class="flex flex-col gap-1.5">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface uppercase">Nome</span>
+                  <input type="text" required placeholder="Seu nome completo" class="w-full bg-surface border border-outline rounded px-4 py-3 text-body-md text-on-surface placeholder:text-on-surface-muted focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+                </label>
+                <label class="flex flex-col gap-1.5">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface uppercase">Telefone / WhatsApp</span>
+                  <input type="tel" required inputmode="tel" placeholder="(11) 99999-9999" class="w-full bg-surface border border-outline rounded px-4 py-3 text-body-md text-on-surface placeholder:text-on-surface-muted focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+                </label>
+                <label class="flex flex-col gap-1.5">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface uppercase">Serviço de interesse</span>
+                  <select class="w-full bg-surface border border-outline rounded px-4 py-3 text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+                    <option>Envelopamento total ou parcial</option>
+                    <option>PPF e proteção de pintura</option>
+                    <option>Películas 3M e antivandalismo</option>
+                    <option>Projeto de som e vídeo</option>
+                    <option>Multimídia, CarPlay e câmera de ré</option>
+                    <option>Pintura de rodas e pinças</option>
+                  </select>
+                </label>
+                <label class="flex flex-col gap-1.5">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface uppercase">Mensagem</span>
+                  <textarea rows="3" placeholder="Modelo/ano do carro e detalhes do projeto..." class="w-full bg-surface border border-outline rounded px-4 py-3 text-body-md text-on-surface placeholder:text-on-surface-muted focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none"></textarea>
+                </label>
+                <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 min-h-11 bg-primary text-on-primary font-label px-6 py-3.5 rounded hover:bg-primary-hover transition-colors">
+                  <span data-design-text-token="label-lg" class="text-label-lg uppercase">Enviar solicitação</span>
+                </button>
+                <p id="form-feedback" role="status" aria-live="polite" class="font-body text-body-sm text-primary hidden">Solicitação recebida. Nossa equipe entrará em contato em breve.</p>
+              </form>
+            </div>
+
+            <div id="unidades" class="lg:col-span-6 flex flex-col gap-6">
+              <div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-primary uppercase">Onde Estamos</span>
+                <h2 class="font-headline text-headline-md text-on-surface mt-2">Unidades em São Paulo</h2>
+              </div>
+
+              <article class="bg-surface-card border border-outline rounded-md p-6 flex flex-col gap-3 hover:border-primary transition-colors">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Krocokar Itaim</h3>
+                <a href="https://maps.google.com/?q=R.+Min.+Jesuino+Cardoso,+41+Vila+Nova+Conceicao+Sao+Paulo+SP" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 text-body-sm text-on-surface-muted hover:text-primary">
+                  <span class="material-symbols-outlined text-primary text-title-md shrink-0" aria-hidden="true">map</span>
+                  <span data-design-text-token="body-sm">R. Min. Jesuíno Cardoso, 41 — Vila Nova Conceição, São Paulo — SP</span>
+                </a>
+                <a href="tel:+551130730001" class="inline-flex items-center gap-3 font-title text-title-md text-on-surface hover:text-primary tabular-nums">
+                  <span class="material-symbols-outlined text-primary text-title-md shrink-0" aria-hidden="true">call</span>
+                  <span data-design-text-token="title-md">(11) 3073-0001</span>
+                </a>
+              </article>
+
+              <article class="bg-surface-card border border-outline rounded-md p-6 flex flex-col gap-3 hover:border-primary transition-colors">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Krocokar Santana</h3>
+                <a href="https://maps.google.com/?q=R.+Maria+Candida,+134+Santana+Sao+Paulo+SP" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 text-body-sm text-on-surface-muted hover:text-primary">
+                  <span class="material-symbols-outlined text-primary text-title-md shrink-0" aria-hidden="true">map</span>
+                  <span data-design-text-token="body-sm">R. Maria Cândida, 134 — Santana, São Paulo — SP</span>
+                </a>
+                <a href="tel:+551129788500" class="inline-flex items-center gap-3 font-title text-title-md text-on-surface hover:text-primary tabular-nums">
+                  <span class="material-symbols-outlined text-primary text-title-md shrink-0" aria-hidden="true">call</span>
+                  <span data-design-text-token="title-md">(11) 2978-8500</span>
+                </a>
+              </article>
+
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">
+                Horário de funcionamento: segunda a sexta, das 8h às 18h · sábado, das 8h às 14h · domingo fechado.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="bg-surface border-t border-outline py-8">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-page-margin flex flex-col sm:flex-row items-center justify-between gap-4">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrB--J7t8wycdeqk6dF10yfBKucvU3No3CHJ0NhW2c2MNgzREkp3Q7g5tFV9COHDqgIRtNT7LYTrhNTKbDYU3Q5ZtlyVO-JFme6OYHMpZHlKtAzJ9AA3rFtzYqABaQPlasHSywbKbB8oWy1KrGXN55HfEmguEnd4yWFL1_s7Y9d7F3i68Sg6p-64QNaPMZu0MgYsaEBwnPQKJnFwquJYtxZHTpc77QIKrD8Z-vx3CLQpBHicJY25Wlo9jFhs" alt="Logotipo oficial Krocokar" class="h-9 w-auto object-contain" data-stitch-original-src="506446eecad1c28c===../../uploads/logo-6e34ea.png">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted text-center">© 2026 Krocokar Customização Automotiva · Desde 1979</p>
+        <div class="flex items-center gap-4">
+          <a href="tel:+551130730001" class="font-label text-label-md text-primary hover:text-primary-hover tabular-nums">Itaim (11) 3073-0001</a>
+          <a href="tel:+551129788500" class="font-label text-label-md text-primary hover:text-primary-hover tabular-nums">Santana (11) 2978-8500</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Modal Galeria -->
+  <div id="gallery-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title" class="fixed inset-0 z-50 bg-surface/95 flex items-center justify-center p-4 sm:p-8">
+    <div class="max-w-4xl w-full bg-surface-card border border-outline rounded-md overflow-hidden flex flex-col">
+      <div class="flex items-center justify-between gap-4 px-6 py-4 border-b border-outline">
+        <div>
+          <span id="modal-category" data-design-text-token="label-sm" class="font-label text-label-sm text-primary uppercase"></span>
+          <h3 id="modal-title" data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface"></h3>
+        </div>
+        <button id="modal-close" type="button" aria-label="Fechar visualização ampliada" class="inline-flex items-center justify-center w-11 h-11 rounded bg-surface border border-outline text-on-surface hover:border-primary hover:text-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="bg-surface"><img id="modal-img" src alt class="w-full max-h-[65vh] object-contain mx-auto"></div>
+      <div class="px-6 py-4 border-t border-outline flex items-center justify-between gap-4">
+        <p id="modal-desc" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted"></p>
+        <a href="#orcamento" id="modal-cta" class="inline-flex items-center justify-center bg-primary text-on-primary font-label px-5 py-2.5 rounded hover:bg-primary-hover shrink-0"><span data-design-text-token="label-lg" class="text-label-lg uppercase">Orçar similar</span></a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var menuBtn = document.getElementById('mobile-menu-btn');
+      var mobileNav = document.getElementById('mobile-nav');
+      if (menuBtn && mobileNav) {
+        menuBtn.addEventListener('click', function () {
+          var isHidden = mobileNav.hasAttribute('hidden');
+          if (isHidden) { mobileNav.removeAttribute('hidden'); menuBtn.setAttribute('aria-expanded', 'true'); }
+          else { mobileNav.setAttribute('hidden', ''); menuBtn.setAttribute('aria-expanded', 'false'); }
+        });
+      }
+      var motionBtn = document.getElementById('motion-toggle');
+      if (motionBtn) {
+        motionBtn.addEventListener('click', function () {
+          var active = document.documentElement.classList.toggle('reduced-motion');
+          motionBtn.setAttribute('aria-pressed', active ? 'true' : 'false');
+        });
+      }
+      var modal = document.getElementById('gallery-modal');
+      var modalImg = document.getElementById('modal-img');
+      var modalTitle = document.getElementById('modal-title');
+      var modalCat = document.getElementById('modal-category');
+      var modalDesc = document.getElementById('modal-desc');
+      var modalClose = document.getElementById('modal-close');
+      var modalCta = document.getElementById('modal-cta');
+      document.querySelectorAll('[data-gallery-item]').forEach(function (item) {
+        item.addEventListener('click', function () {
+          modalImg.src = item.getAttribute('data-img');
+          modalImg.alt = item.getAttribute('data-title');
+          modalTitle.textContent = item.getAttribute('data-title');
+          modalCat.textContent = item.getAttribute('data-category');
+          modalDesc.textContent = item.getAttribute('data-desc');
+          modal.removeAttribute('hidden');
+        });
+      });
+      if (modalClose) modalClose.addEventListener('click', function () { modal.setAttribute('hidden', ''); });
+      if (modalCta) modalCta.addEventListener('click', function () { modal.setAttribute('hidden', ''); });
+      var form = document.getElementById('quote-form');
+      var fb = document.getElementById('form-feedback');
+      if (form && fb) {
+        form.addEventListener('submit', function (e) { e.preventDefault(); fb.classList.remove('hidden'); form.reset(); });
+      }
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "Krocokar — Customização Automotiva",
+  "description": "Customização automotiva, envelopamento, proteção PPF, películas 3M, som e multimídia em São Paulo desde 1979.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
